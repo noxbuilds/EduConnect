@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduConnect — [Nom de la Page]</title>
+</head>
+<body>
+<header>
+<h1>🏫 EduConnect</h1>
+<p>Lycée Technique de Cotonou</p>
+</header>
+<nav>
+<a href="index.html">Accueil</a> |
+<a href="eleves.html">Élèves</a> |
+<a href="bulletin.html">Bulletin</a>
+</nav>
+<main>
+<!-- Contenu de la page ici -->
+ <h3>Rechercher un élève</h3>
+<!-- Champ texte -->
+<label for="nom">Nom de l'élève :</label>
+<input type="text" id="nom" name="nom" placeholder="Ex : Mensah">
+<!-- Bouton de soumission -->
+<button type="submit">Rechercher</button>
+<br>
+<table>
+     <caption>Liste des élèves — Terminale D</caption>
+<!-- En-tête du tableau -->
+<thead>
+ <tr>
+     <th>Matricule</th>
+     <th>Nom</th>
+     <th>Prénom</th>
+     <th>Date de Naissance</th>
+     <th>Moyenne</th>
+     <th>Statut</th>
+ </tr>
+</thead>
+<!-- Corps du tableau -->
+<tbody>
+<tr>
+    <td>LTC2025001</td>
+    <td>Mensah</td>
+    <td>Kofi</td>
+    <td>01/03/2006</td>
+    <td>14.50</td>
+    <td>Admis</td>
+</tr>
+<tr>
+    <td>LTC2025002</td>
+    <td>Padonou</td>
+    <td>Abigaïl</td>
+    <td>24/08/2002</td>
+    <td>11.25</td>
+    <td>Admis</td>
+</tr>
+<tr>
+    <td>LTC2025003</td>
+    <td>Allagbe</td>
+    <td>Fabrice</td>
+    <td>31/11/2010</td>
+    <td>7.80</td>
+    <td>Ajourné</td>
+</tr>
+<tr>
+    <td>LTC2025004</td>
+    <td>Baba</td>
+    <td>Ali</td>
+    <td>23/01/2001</td>
+    <td>17.43</td>
+    <td>Admis</td>
+</tr>
+<tr>
+    <td>LTC2025005</td>
+    <td>Ryomen</td>
+    <td>Sukuna</td>
+    <td>09/03/1485</td>
+    <td>19.90</td>
+    <td>Admis</td>
+</tr>
+</tbody>
+<!-- Pied du tableau (totaux, légendes) -->
+<tfoot>
+<tr>
+<td colspan="4">Moyenne de classe :</td>
+<td>11.18</td>
+<td></td>
+</tr>
+</tfoot>
+</table>
+</main>
+<footer>
+<p>© 2025 EduConnect — Lycée Technique de Cotonou</p>
+<p>📞 +229 01 23 45 67 | ✉️ contact@lycee-cotonou.bj</p>
+</footer>
+</body>
+</html>
