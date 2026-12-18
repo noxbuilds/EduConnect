@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+<h1>🏫 EduConnect</h1>
+<p>Lycée Technique de Cotonou</p>
+<nav>
+<a href="login.html">Connexion</a> |
+<a href="inscription.html">Inscription</a> |
+<a href="bulletin_complet.html">Bulletin complet</a> |
+<a href="saisie_notes.html">Saisie de notes</a> |
+</nav>
+<h2>Saisie de notes</h2>
+</header>
+    <form action="dashboard.php" method="POST">
+        <fieldset>
+            <legend>Saisie de notes</legend>
+            <label for="classe">Classe :</label>
+             <select id="classe" name="classe" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="6A">6ème A</option>
+            <option value="3B">3ème B</option>
+            <option value="tleD">Terminale D</option>
+            </select>
+            <br>
+            <label for="matiere">Matière :</label>
+            <select id="matiere" name="matiere" required>
+                <option value="">-- Sélectionner --</option>
+                <option value="math">Mathématiques</option>
+                <option value="physique">Physique-Chimie</option>
+                <option value="svt">SVT</option>
+                <option value="francais">Français</option>
+                <option value="anglais">Anglais</option>
+                <option value="histoire">Histoire-Géo</option>
+                <option value="eps">EPS</option>    
+            </select>
+            <br>
+            <label for="note">Note :</label>
+            <input type="number" id="note" name="note" min="0" max="20" step="0.05" required>
+            <br>
+            <input type="submit" value="Enregistrer les notes">
+        </fieldset>
+    </form>
+
+   <table>
+     <caption>Liste des élèves</caption>
+<!-- En-tête du tableau -->
+<thead>
+ <tr>
+     <th>Eleves</th>
+     <th>Note/20</th>
+     <th>Progression</th>
+ </tr>
+</thead>
+<!-- Corps du tableau -->
+<tbody>
+<tr>
+    <td>Mensah Kofi</td>
+    <td>14.50</td>
+    <td>
+        <progress id="moyenne" max="20" value="14.5">14.5/20</progress>
+    </td>
+</tr>
+<tr>
+    <td>Abigaïl Padonou</td>
+    <td>11.25</td>
+    <td>
+        <progress id="moyenne" max="20" value="11.25">11.25/20</progress>
+    </td>
+</tr>
+<tr>
+    <td>Allagbe Fabrice</td>
+    <td>7.80</td>
+    <td>
+        <progress id="moyenne" max="20" value="7.8">7.8/20</progress>
+    </td>
+</tr>
+<tr>
+    <td>Baba Ali</td>
+    <td>17.43</td>
+    <td>
+        <progress id="moyenne" max="20" value="17.43">17.43/20</progress>
+    </td>
+</tr>
+<tr>
+    <td>Ryomen Sukuna</td>
+    <td>19.90</td>  
+    <td>
+        <progress id="moyenne" max="20" value="19.9">19.9/20</progress>
+    </td>
+</tr>
+</tbody>
+<!-- Pied du tableau (totaux, légendes) -->
+<tfoot>
+<tr>
+<td><strong>Moyenne de classe: </strong></td>
+<td><strong>11,58</strong></td>
+<td><strong><progress max="20" value="11.58">11.58/20</progress></strong></td>
+</tr>
+</tfoot>
+</table>
+<p>Le <abbr title="Lycée Technique de Cotonou">LTC</abbr> organise ses examens en novembre.</p>
+<!-- Adresse -->
+<address>
+Lycée Technique de Cotonou<br>
+Rue des Palmiers, Cotonou, Bénin<br>
+<a href="tel:+22901234567">+229 01 23 45 67</a>
+</address>
+</body>
+</html>
